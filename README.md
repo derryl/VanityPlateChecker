@@ -21,4 +21,4 @@ Python 3 (no third-party packages needed).
 
 ## How it works
 
-Hits the CA DMV's plate-check JSON API directly (`checkPers.do`) after establishing a session through their standard init/start handshake. No headless browser, no Selenium, no scraping — just plain HTTP requests.
+Hits the CA DMV's plate-check JSON API (`checkPers.do`) after establishing a session through their standard init/start handshake. Uses only Python standard library HTTP requests.
